@@ -44,12 +44,15 @@ onMounted(() => {
 </script>
 
 <template>
+  <h1 class="text-lg font-bold">Pokedex</h1>
+  <p class="font-[Nunito]">Welcome to the Pokedex!</p>
   <v-row class="gap-1 justify-center my-5">
     <v-chip
       v-for="type in availableTypes"
       :key="type"
       :text="type"
       density="compact"
+      label
       :class="
         typeFilter === type
           ? `border-lg type-${type} font-weight-bold`
@@ -60,7 +63,7 @@ onMounted(() => {
     />
   </v-row>
 
-  <v-row class="justify-center my-10">
+  <v-row class="justify-center my-5 px-3">
     <v-text-field
       v-model="searchQuery"
       label="Search Pokémon..."
@@ -68,7 +71,6 @@ onMounted(() => {
       hide-details
       variant="outlined"
       density="compact"
-      max-width="300"
       prepend-inner-icon="mdi-magnify"
     />
   </v-row>
@@ -76,7 +78,7 @@ onMounted(() => {
   <div v-if="loading" class="h-screen d-flex align-center justify-center">
     <v-progress-circular indeterminate color="primary" />
   </div>
-  <v-row v-else class="my-10">
+  <v-row v-else class="my-10 pa-0">
     <v-col
       cols="12"
       md="3"

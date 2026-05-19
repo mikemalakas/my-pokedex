@@ -6,7 +6,7 @@ import Appbar from "@/components/Appbar.vue";
   <v-app>
     <Appbar />
     <v-main>
-      <v-sheet>
+      <v-sheet color="background">
         <v-container max-width="1300">
           <RouterView />
         </v-container>

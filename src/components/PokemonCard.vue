@@ -1,5 +1,6 @@
 <script setup>
 import { useRouter } from "vue-router";
+import ChipType from "@/components/ChipType.vue";
 
 const router = useRouter();
 
@@ -27,19 +28,11 @@ const goToPokemonDetails = () => {
     <v-card-text>
       <p class="text-center">#{{ String(pokemon.id).padStart(3, "0") }}</p>
       <div class="">
-        <v-img :src="pokemon.image" class="mx-auto" width="80" />
+        <v-img :src="pokemon.image" class="mx-auto" width="100" />
       </div>
       <h3 class="text-center">{{ pokemon.name }}</h3>
-      <div class="d-flex justify-center">
-        <v-chip
-          v-for="type in pokemon.types"
-          :key="type"
-          class="ma-2 text-subtitle-2 poke-type"
-          :class="`type-${type}`"
-          density="compact"
-        >
-          {{ type }}
-        </v-chip>
+      <div class="d-flex justify-center gap-2">
+        <chip-type v-for="type in pokemon.types" :key="type" :type="type" />
       </div>
     </v-card-text>
   </v-card>

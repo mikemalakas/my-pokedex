@@ -32,6 +32,7 @@ export default createVuetify({
         colors: {
           primary: "#90CAF9",
           header: "#EF5350",
+          background: "#121212",
         },
       },
     },
