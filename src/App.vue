@@ -1,11 +1,18 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import Appbar from "@/components/Appbar.vue";
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <v-app>
+    <Appbar />
+    <v-main>
+      <v-sheet>
+        <v-container max-width="1300">
+          <RouterView />
+        </v-container>
+      </v-sheet>
+    </v-main>
+  </v-app>
 </template>
 
 <style scoped></style>
