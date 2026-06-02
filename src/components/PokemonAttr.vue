@@ -15,7 +15,7 @@ const props = defineProps({
 });
 </script>
 <template>
-  <v-sheet class="border d-flex items-center pa-1 gap-2">
+  <v-sheet class="border d-flex items-center pa-1 gap-2 h-100">
     <v-icon>{{ icon }}</v-icon>
     <div>
       <p class="text-label">{{ title }}</p>

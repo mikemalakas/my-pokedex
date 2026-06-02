@@ -80,7 +80,7 @@ onMounted(() => {
   </div>
   <v-row v-else class="my-10 pa-0">
     <v-col
-      cols="12"
+      cols="6"
       md="3"
       sm="4"
       v-for="pokemon in paginatedPokemonsData"
